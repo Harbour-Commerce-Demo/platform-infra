@@ -1,3 +1,3 @@
 name: inventory-service
 image:
-  tag: endpoint-202612151606
+  tag: sha-43d762027c875ed289cae6165067afc49f364f97
