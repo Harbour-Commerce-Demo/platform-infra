@@ -2,4 +2,4 @@ name: pre-sales-runtime-remediation-php2shell
 port: 8081
 healthPath: /health
 image:
-  tag: sha-c0c19a3234296288ae6e3cbb433e2bc6eb6c0e58
+  tag: sha-fab10b88cece5716986c4ae6456839eee000de17
